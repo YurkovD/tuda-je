@@ -33,6 +33,41 @@ Web-версия:
 
 После установки приложение открывается на весь экран без адресной строки.
 
+## English
+
+**Tuda je** is a ride-sharing service that connects passengers and drivers.
+
+Website: **https://tudaje.ru/**
+
+### About
+
+Tuda je helps passengers and drivers find each other, build routes on OpenStreetMap, and arrange trips directly.
+
+Key features:
+
+- find nearby passengers and drivers;
+- road-based route planning;
+- real-time orders and trips;
+- scheduled trips;
+- chat between driver and passenger;
+- trip history and ratings;
+- choice of currency for driver gratuity.
+
+### How to open
+
+Web version:
+
+**https://tudaje.ru/**
+
+The app can be installed directly from Google Chrome as a PWA:
+
+1. Open **https://tudaje.ru/** in Chrome.
+2. Open the browser menu.
+3. Tap **“Install and create shortcut”**.
+4. Choose **“Install”**.
+
+Once installed, the app opens full-screen without an address bar.
+
 ## Мобильное приложение
 
 APK в этом репозитории не публикуется. Пользуйтесь web-версией и установкой через Chrome.
