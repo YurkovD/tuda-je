@@ -4,6 +4,17 @@
 
 Сайт: **https://tudaje.ru/**
 
+## Скриншоты
+
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/ru/01-home.jpg" width="180" alt="Главная страница"><br><sub>Главная</sub></td>
+    <td align="center"><img src="screenshots/ru/02-passenger.jpg" width="180" alt="Попутчик"><br><sub>Попутчик</sub></td>
+    <td align="center"><img src="screenshots/ru/03-driver.jpg" width="180" alt="Водитель"><br><sub>Водитель</sub></td>
+    <td align="center"><img src="screenshots/ru/04-scheduled.jpg" width="180" alt="Запланированные поездки"><br><sub>Запланированные поездки</sub></td>
+  </tr>
+</table>
+
 ## О проекте
 
 «Туда же» помогает попутчикам и водителям находить друг друга, строить маршруты по OpenStreetMap и договариваться о поездке напрямую.
@@ -38,6 +49,17 @@ Web-версия:
 **Tuda je** is a ride-sharing service that connects passengers and drivers.
 
 Website: **https://tudaje.ru/**
+
+### Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/en/01-home.jpg" width="180" alt="Home page"><br><sub>Home</sub></td>
+    <td align="center"><img src="screenshots/en/02-passenger.jpg" width="180" alt="Passenger"><br><sub>Passenger</sub></td>
+    <td align="center"><img src="screenshots/en/03-driver.jpg" width="180" alt="Driver"><br><sub>Driver</sub></td>
+    <td align="center"><img src="screenshots/en/04-scheduled.jpg" width="180" alt="Scheduled trips"><br><sub>Scheduled trips</sub></td>
+  </tr>
+</table>
 
 ### About
 
